@@ -10,18 +10,14 @@
     "grep": {},
     "grepInvert": null,
     "maxFailures": 0,
-    "metadata": {
-      "actualWorkers": 1
-    },
+    "metadata": {},
     "preserveOutput": "always",
     "projects": [
       {
         "outputDir": "C:/Playwright2026/KAPRUKA-PLAYWRIGHT/reports/test-artifacts",
         "repeatEach": 1,
         "retries": 1,
-        "metadata": {
-          "actualWorkers": 1
-        },
+        "metadata": {},
         "id": "setup",
         "name": "setup",
         "testDir": "C:/Playwright2026/KAPRUKA-PLAYWRIGHT/tests",
@@ -35,9 +31,7 @@
         "outputDir": "C:/Playwright2026/KAPRUKA-PLAYWRIGHT/reports/test-artifacts",
         "repeatEach": 1,
         "retries": 1,
-        "metadata": {
-          "actualWorkers": 1
-        },
+        "metadata": {},
         "id": "chromium",
         "name": "chromium",
         "testDir": "C:/Playwright2026/KAPRUKA-PLAYWRIGHT/tests",
@@ -87,64 +81,27 @@
     "workers": 1,
     "webServer": null
   },
-  "suites": [
+  "suites": [],
+  "errors": [
     {
-      "title": "e2e\\mobile.spec.ts",
-      "file": "e2e/mobile.spec.ts",
-      "column": 0,
-      "line": 0,
-      "specs": [],
-      "suites": [
-        {
-          "title": "SauceDemo Mobile Automation (Stable)",
-          "file": "e2e/mobile.spec.ts",
-          "line": 4,
-          "column": 6,
-          "specs": [
-            {
-              "title": "Mobile Flow - Login + Menu + Add to Cart",
-              "ok": true,
-              "tags": [],
-              "tests": [
-                {
-                  "timeout": 60000,
-                  "annotations": [],
-                  "expectedStatus": "passed",
-                  "projectId": "chromium",
-                  "projectName": "chromium",
-                  "results": [
-                    {
-                      "workerIndex": 0,
-                      "parallelIndex": 0,
-                      "status": "passed",
-                      "duration": 6690,
-                      "errors": [],
-                      "stdout": [],
-                      "stderr": [],
-                      "retry": 0,
-                      "startTime": "2026-04-11T03:56:41.928Z",
-                      "annotations": [],
-                      "attachments": []
-                    }
-                  ],
-                  "status": "expected"
-                }
-              ],
-              "id": "8b7e1777ae2df59ed042-e3615c4a47f2137dbbac",
-              "file": "e2e/mobile.spec.ts",
-              "line": 5,
-              "column": 7
-            }
-          ]
-        }
-      ]
+      "message": "Error: Cannot find module '../../fixtures/fixtures'\nRequire stack:\n- C:\\Playwright2026\\KAPRUKA-PLAYWRIGHT\\tests\\e2e\\combogiftsusingfixtures.spec.ts\n- C:\\Playwright2026\\KAPRUKA-PLAYWRIGHT\\node_modules\\playwright\\lib\\transform\\transform.js\n- C:\\Playwright2026\\KAPRUKA-PLAYWRIGHT\\node_modules\\playwright\\lib\\common\\configLoader.js\n- C:\\Playwright2026\\KAPRUKA-PLAYWRIGHT\\node_modules\\playwright\\lib\\program.js\n- C:\\Playwright2026\\KAPRUKA-PLAYWRIGHT\\node_modules\\@playwright\\test\\cli.js",
+      "stack": "Error: Cannot find module '../../fixtures/fixtures'\nRequire stack:\n- C:\\Playwright2026\\KAPRUKA-PLAYWRIGHT\\tests\\e2e\\combogiftsusingfixtures.spec.ts\n- C:\\Playwright2026\\KAPRUKA-PLAYWRIGHT\\node_modules\\playwright\\lib\\transform\\transform.js\n- C:\\Playwright2026\\KAPRUKA-PLAYWRIGHT\\node_modules\\playwright\\lib\\common\\configLoader.js\n- C:\\Playwright2026\\KAPRUKA-PLAYWRIGHT\\node_modules\\playwright\\lib\\program.js\n- C:\\Playwright2026\\KAPRUKA-PLAYWRIGHT\\node_modules\\@playwright\\test\\cli.js\n    at Object.<anonymous> (C:\\Playwright2026\\KAPRUKA-PLAYWRIGHT\\tests\\e2e\\combogiftsusingfixtures.spec.ts:1:1)",
+      "location": {
+        "file": "C:\\Playwright2026\\KAPRUKA-PLAYWRIGHT\\tests\\e2e\\combogiftsusingfixtures.spec.ts",
+        "column": 1,
+        "line": 1
+      },
+      "snippet": "\u001b[90m   at \u001b[39me2e\\combogiftsusingfixtures.spec.ts:1\n\n\u001b[0m\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 1 |\u001b[39m \u001b[36mimport\u001b[39m { test\u001b[33m,\u001b[39m expect } \u001b[36mfrom\u001b[39m \u001b[32m'../../fixtures/fixtures'\u001b[39m\u001b[33m;\u001b[39m\n \u001b[90m   |\u001b[39m \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 2 |\u001b[39m\n \u001b[90m 3 |\u001b[39m test(\u001b[32m'Get first product using fixture'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m ({ comboPage }) \u001b[33m=>\u001b[39m {\n \u001b[90m 4 |\u001b[39m\u001b[0m"
+    },
+    {
+      "message": "Error: No tests found.\nMake sure that arguments are regular expressions matching test files.\nYou may need to escape symbols like \"$\" or \"*\" and quote the arguments.",
+      "stack": "Error: No tests found.\nMake sure that arguments are regular expressions matching test files.\nYou may need to escape symbols like \"$\" or \"*\" and quote the arguments."
     }
   ],
-  "errors": [],
   "stats": {
-    "startTime": "2026-04-11T03:56:40.693Z",
-    "duration": 10059.728000000001,
-    "expected": 1,
+    "startTime": "2026-04-13T09:38:27.833Z",
+    "duration": 73.24099999999999,
+    "expected": 0,
     "skipped": 0,
     "unexpected": 0,
     "flaky": 0

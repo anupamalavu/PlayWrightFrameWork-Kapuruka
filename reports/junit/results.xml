@@ -1,6 +1,2 @@
-<testsuites id="" name="" tests="1" failures="0" skipped="0" errors="0" time="10.059728000000002">
-<testsuite name="e2e\mobile.spec.ts" timestamp="2026-04-11T03:56:40.819Z" hostname="chromium" tests="1" failures="0" skipped="0" time="6.69" errors="0">
-<testcase name="SauceDemo Mobile Automation (Stable) › Mobile Flow - Login + Menu + Add to Cart" classname="e2e\mobile.spec.ts" time="6.69">
-</testcase>
-</testsuite>
+<testsuites id="" name="" tests="0" failures="0" skipped="0" errors="0" time="0.07324099999999999">
 </testsuites>
