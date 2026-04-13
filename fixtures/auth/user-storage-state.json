@@ -1,0 +1,105 @@
+{
+  "cookies": [
+    {
+      "name": "JSESSIONID",
+      "value": "39D6B4718614CE2B1F9BA3694665383C",
+      "domain": "www.kapruka.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "KAP_UBI",
+      "value": "34RUISV6ATUV",
+      "domain": ".kapruka.com",
+      "path": "/",
+      "expires": 1775270322.854743,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_kp_vid",
+      "value": "39548955-052f-4519-9031-63f26847b40a",
+      "domain": ".kapruka.com",
+      "path": "/",
+      "expires": 1806201523,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_kp_last",
+      "value": "1774665523",
+      "domain": ".kapruka.com",
+      "path": "/",
+      "expires": 1774751923,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_kp_ft",
+      "value": "dir~non~~1774665523",
+      "domain": ".kapruka.com",
+      "path": "/",
+      "expires": 1775875123,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_kp_lt",
+      "value": "dir~non~~1774665523",
+      "domain": ".kapruka.com",
+      "path": "/",
+      "expires": 1775875123,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_kp_tp",
+      "value": "dir~non~~1774665523",
+      "domain": ".kapruka.com",
+      "path": "/",
+      "expires": 1775875123,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "cfzs_google-analytics_v4",
+      "value": "%7B%22GFUm_pageviewCounter%22%3A%7B%22v%22%3A%221%22%7D%7D",
+      "domain": ".kapruka.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "cfz_google-analytics_v4",
+      "value": "%7B%22GFUm_engagementDuration%22%3A%7B%22v%22%3A%220%22%2C%22e%22%3A1806201524030%7D%2C%22GFUm_engagementStart%22%3A%7B%22v%22%3A%221774665524030%22%2C%22e%22%3A1806201524030%7D%2C%22GFUm_counter%22%3A%7B%22v%22%3A%221%22%2C%22e%22%3A1806201524030%7D%2C%22GFUm_ga4sid%22%3A%7B%22v%22%3A%221206309560%22%2C%22e%22%3A1774667324030%7D%2C%22GFUm_session_counter%22%3A%7B%22v%22%3A%221%22%2C%22e%22%3A1806201524030%7D%2C%22GFUm_ga4%22%3A%7B%22v%22%3A%2221cd3ff7-d7b1-467f-a818-2c1258ccd124%22%2C%22e%22%3A1806201524030%7D%2C%22GFUm__z_ga_audiences%22%3A%7B%22v%22%3A%2221cd3ff7-d7b1-467f-a818-2c1258ccd124%22%2C%22e%22%3A1806201524030%7D%2C%22GFUm_let%22%3A%7B%22v%22%3A%221774665524030%22%2C%22e%22%3A1806201524030%7D%7D",
+      "domain": ".kapruka.com",
+      "path": "/",
+      "expires": 1806201523.208831,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "G_ENABLED_IDPS",
+      "value": "google",
+      "domain": ".www.kapruka.com",
+      "path": "/",
+      "expires": 1809225523.317587,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    }
+  ],
+  "origins": []
+}
